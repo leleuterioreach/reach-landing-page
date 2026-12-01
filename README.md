@@ -1,2 +1,1 @@
-# reach-landing-page
-REACH.ai — AI-powered customer engagement platform
+REACH.ai V7 — V6 layout and subscriptions retained. Explicit inline text colors and matching section backgrounds address the five reported contrast failures. Pricing remains proposed; demo URL and checkout require production verification.
